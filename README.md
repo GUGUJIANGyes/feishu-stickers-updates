@@ -1,0 +1,17 @@
+# 飞书搜表情
+
+在飞书桌面端点一下聊天输入框，按快捷键搜图。左键点图粘贴，右键复制，确认后自行发送。
+
+[下载最新版本](https://github.com/XX199825/feishu-stickers-updates/releases/latest)
+
+- Windows 10 / 11 x64 请运行 `Feishu-Stickers-Windows-x64.exe`，使用 Ctrl + Alt + B。
+- macOS 11 及以上的 Apple 芯片与 Intel 机型请运行 `Feishu-Stickers-macOS-Universal.pkg`，或从 Mac Direct 压缩包安装。打开“飞书搜表情”，点击“开启自动粘贴”，允许辅助功能后，从飞书输入框按 ⌘ + ⌥ + B。升级后若仍提示未授权，重新添加“应用程序”里的新版并重启。
+- Mac 程序使用本地临时签名，未获 Apple 开发者签名和公证。安装前请确认来源。1.1 及更早版本需手动升级一次。
+
+## 更新和数据
+
+1.2 版起，客户端在启动时及运行期间每隔 24 小时检查更新。图库增量按地址去重，最新可用数据保存在本机。软件新版经用户确认后下载，验证签名和文件哈希后手动安装。可从托盘或菜单栏手动检查。
+
+本仓库只存放更新清单、公开图库索引和刷新脚本。安装包在 Releases 中发布。更新检查访问 GitHub，在线搜索会向第三方图源提交搜索词，下载图片会访问对应的图片服务器。收藏与最近使用仅保存在本机，不上传本仓库。
+
+图库内容来自 [皮蛋表情包](https://pdan.com.cn/)、[MemeCub](https://memecub.com/zh/guides)、[MemeBako](https://memebako.com/) 和 [Capoo Gallery](https://cst-cat.github.io/capoo-gallery/)，使用 [Capoo Vault](https://github.com/CST-Cat/capoo-vault) 标注。新增索引自动刷新皮蛋近期发布的图片，未收录全部网络图片。第三方图片的权利归各自权利人所有。本工具为独立开发，与飞书官方无隶属关系。
